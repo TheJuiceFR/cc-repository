@@ -1,12 +1,12 @@
 repository = {
-  ccr = "https://raw.githubusercontent.com/TheJuiceFR/cc-ccr/refs/heads/main",
-  ccinit = "https://raw.githubusercontent.com/TheJuiceFR/cc-ccinit/refs/heads/main",
-  ccrGUI = "https://raw.githubusercontent.com/TheJuiceFR/cc-ccrGUI/refs/heads/main",
-  jTurtle = "https://raw.githubusercontent.com/TheJuiceFR/cc-jTurtle/refs/heads/main",
-  pack = "https://raw.githubusercontent.com/TheJuiceFR/cc-pack/refs/heads/main",
-  rednetUDP = "https://raw.githubusercontent.com/TheJuiceFR/cc-rednetUDP/refs/heads/main",
-  guiUtils = "https://raw.githubusercontent.com/TheJuiceFR/cc-misc/refs/heads/main/guiutils",
-  romGames = "https://raw.githubusercontent.com/TheJuiceFR/cc-ccr/refs/heads/main/romGames",
+  ccr = "https://github.com/TheJuiceFR/cc-ccr/raw/main",
+  ccinit = "https://github.com/TheJuiceFR/cc-ccinit/raw/main",
+  ccrGUI = "https://github.com/TheJuiceFR/cc-ccrGUI/raw/main",
+  jTurtle = "https://github.com/TheJuiceFR/cc-jTurtle/raw/main",
+  pack = "https://github.com/TheJuiceFR/cc-pack/raw/main",
+  rednetUDP = "https://github.com/TheJuiceFR/cc-rednetUDP/raw/main",
+  guiUtils = "https://github.com/TheJuiceFR/cc-misc/raw/main/guiutils",
+  romGames = "https://github.com/TheJuiceFR/cc-ccr/raw/main/romGames",
 }
 
 return repository
