@@ -6,7 +6,7 @@ repository = {
   pack = "https://github.com/TheJuiceFR/cc-pack/raw/main",
   rednetUDP = "https://github.com/TheJuiceFR/cc-rednetUDP/raw/main",
   guiUtils = "https://github.com/TheJuiceFR/cc-misc/raw/main/guiutils",
-  romGames = "https://github.com/TheJuiceFR/cc-ccr/raw/main/romGames",
+  romGames = "https://github.com/TheJuiceFR/cc-misc/raw/main/romGames",
 }
 
 return repository
