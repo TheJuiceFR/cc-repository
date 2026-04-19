@@ -1,6 +1,6 @@
 repository = {
   ccr = "https://github.com/TheJuiceFR/cc-ccr/raw/main",
-  ccinit = "https://github.com/TheJuiceFR/cc-ccinit/raw/main",
+  ccEvent = "https://github.com/TheJuiceFR/cc-ccEvent/raw/main",
   ccrGUI = "https://github.com/TheJuiceFR/cc-ccrGUI/raw/main",
   jTurtle = "https://github.com/TheJuiceFR/cc-jTurtle/raw/main",
   pack = "https://github.com/TheJuiceFR/cc-pack/raw/main",
