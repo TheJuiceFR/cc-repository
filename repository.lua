@@ -1,4 +1,4 @@
-repository = {
+{
   ccr = "https://github.com/TheJuiceFR/cc-ccr/raw/main",
   ccEvent = "https://github.com/TheJuiceFR/cc-ccEvent/raw/main",
   ccrGUI = "https://github.com/TheJuiceFR/cc-ccrGUI/raw/main",
@@ -8,5 +8,3 @@ repository = {
   guiUtils = "https://github.com/TheJuiceFR/cc-misc/raw/main/guiutils",
   romGames = "https://github.com/TheJuiceFR/cc-misc/raw/main/romGames",
 }
-
-return repository
