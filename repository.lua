@@ -4,7 +4,7 @@
   ccrGUI = "https://github.com/TheJuiceFR/cc-ccrGUI/raw/main",
   jTurtle = "https://github.com/TheJuiceFR/cc-jTurtle/raw/main",
   pack = "https://github.com/TheJuiceFR/cc-pack/raw/main",
-  rednetUDP = "https://github.com/TheJuiceFR/cc-rednetUDP/raw/main",
+  rednetPlus = "https://github.com/TheJuiceFR/cc-rednetPlus/raw/main",
   guiUtils = "https://github.com/TheJuiceFR/cc-misc/raw/main/guiutils",
   romGames = "https://github.com/TheJuiceFR/cc-misc/raw/main/romGames",
 }
